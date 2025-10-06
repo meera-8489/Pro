@@ -1,0 +1,27 @@
+<html>
+<head>
+<script language="javascript">
+function checkChar() 
+{
+var word = f1.t1.value;
+if (word.charAt(0) === word.charAt(0).toUpperCase()) 
+{
+alert("First character of given string is upperChar:"+word);
+} 
+else
+ {
+alert("First character is not uppercase.");
+}
+}
+</script>
+</head>
+<body background="wall.jpg"><br>
+<h3>Check first character of string is uppercase in JavaScript:</h3>
+<hr><br>
+<form name="f1" method="post"onsubmit="checkChar();">
+Enter string:<input type="text" name="t1"><br><br>
+<input type="submit" name="b1" value="CheckChar">
+<input type="reset" name="b2" value="Reset"><br><br>
+</form>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<html>
+<body>
+    <h2>VB-script program</h2>
+    <form name="f1" method="post" onsubmit="return fib1()">
+        Enter number: <input type="text" name="t1"><br><br>
+        <input type="submit" name="b1" value="Click to print Fibonacci">
+        <input type="reset" name="b2" value="Reset"><br><br>
+    </form>
+    <div id="result"></div>
+    <script>
+        function fib1() {
+            var n1 = parseInt(document.f1.t1.value);
+            var a = 0;
+            var b = 1;
+            var result = "Fibonacci series Numbers:<br/>";
+            
+            if (isNaN(n1) || n1 <= 0) {
+                document.getElementById("result").innerHTML = "Please enter a valid positive number!";
+                return false;
+            }
+
+            while (b <= n1) {
+                result += b + "<br/>";
+                var c = a + b;
+                a = b;
+                b = c;
+            }
+
+            result += "<p>End of program</p>";
+            document.getElementById("result").innerHTML = result;
+            return false; // Prevent form submission
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<html>
+<head>
+<title>Number in words</title>
+<script language="javascript">
+function convert()
+{
+var num=document.forms["frm1"].num.value;
+document.forms["frm1"].words.value="";
+if(isNaN(num))
+{
+alert("not a number");
+}
+else if(num<0||num>999)
+{
+alert("out of Range");
+
+}
+else
+{
+var len=num.length;
+var words="";
+for(var i=0;i<len;i++)
+{
+var n=num.substr(i,1)
+switch(n)
+{
+case'0':words+="zero ";break;
+case'1':words+="one ";break;
+case'2':words+="Two ";break;
+case'3':words+="three ";break;
+case'4':words+="four ";break;
+case'5':words+="five ";break;
+case'6':words+="six ";break;
+case'7':words+="seven ";break;
+case'8':words+="eight ";break;
+default:words+="nine ";
+}
+}
+document.forms["frm1"].words.value=words;
+}
+}
+</script>
+</head>
+<body background="wall.jpg">
+<form name="frm1">
+<center><h3>NUMBER IN WORDS</h3></center>
+<br/>
+<center>Enter a number:<input type="text"name="num"</input><br/></center>
+<br/>
+<center><input type="button"name="inwords"value="In words"onclick="convert()"></input></center>
+<br/><br/><center>Number in words:<input type="text"name="words"</input></center>
+<br/>
+</form>
+</body>
+</html>
